@@ -1010,6 +1010,17 @@ footer .copy {
 .project-txt .key {
 	margin-bottom: 24px;
 }
+.focus-link {
+	display: block;
+	margin-top: 8px;
+}
+.focus-link:hover {
+	color: #f24e1e;
+}
+.focus-link svg {
+	margin-top: -3px;
+	vertical-align: middle;
+}
 
 /* RWD */
 @media screen and (max-width: 1600px) {
